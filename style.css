@@ -1,0 +1,17 @@
+.card{
+    margin: 20px;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.nav-link:hover {
+    color: #d4f5e9 !important;
+}
+footer {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+footer a:hover {
+    color: #28a745 !important;
+} 
